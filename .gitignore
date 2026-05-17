@@ -1,0 +1,36 @@
+# --- Python general ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# --- Virtual environment ---
+.venv/
+env/
+venv/
+ENV/
+
+# --- VS Code settings ---
+.vscode/
+.history/
+
+# --- OS junk files ---
+.DS_Store
+Thumbs.db
+
+# --- Flask / local run ---
+instance/
+*.sqlite3
+*.db
+flask_session/
+
+# --- Environment / secrets ---
+*.env
+.env.*
+
+app/config/config_files/*.ini
+!app/config/config_files/.gitkeep

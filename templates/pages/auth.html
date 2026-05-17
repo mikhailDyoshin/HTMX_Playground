@@ -1,0 +1,8 @@
+{% from "/macros/nav_link.html" import nav_link %}
+
+{% extends "base.html" %}
+
+{% block body %}
+Auth
+<a class="nav_link" hx-trigger="click" hx-get="/log_in" hx-target="body">Log in</a>
+{% endblock %}
