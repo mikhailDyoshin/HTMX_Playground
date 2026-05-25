@@ -1,8 +1,0 @@
-{% from "/macros/nav_link.html" import nav_link %}
-
-<div id="menu" hx-spaw-oob="innerHTML">
-	{% for i in items %}
-	{{ nav_link(i) }}
-	{% endfor %}
-	<a class="nav_link" hx-trigger="click" hx-get="/log_out" hx-target="body">Log out</a>
-</div>

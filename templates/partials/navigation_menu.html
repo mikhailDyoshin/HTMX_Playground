@@ -1,0 +1,8 @@
+{% from "/macros/nav_link.html" import nav_link %}
+
+<div id="menu" class={{ style }}>
+	{% for i in items %}
+	{{ nav_link(i) }}
+	{% endfor %}
+	<a class="nav_link" hx-trigger="click" hx-post="/log_out" hx-target="#app">Log out</a>
+</div>

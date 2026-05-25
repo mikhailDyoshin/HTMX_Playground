@@ -1,0 +1,6 @@
+NAVIGATION_STYLE = "navigation"
+NAVIGATION_LINK_STYLE = ""
+PAGES_FOLDER = "/pages"
+PARTIALS_FOLDER = "/partials"
+PATH_TO_NAVIGATION_TEMPLATE = "/partials/navigation_menu.html"
+PATH_TO_NAVIGATION_PARTIAL_TEMPLATE = "/partials/navigation_menu_oob.html"

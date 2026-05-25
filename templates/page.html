@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block body %}
+
+<header></header>
+
+<aside id="sidebar">
+	{% include "/partials/navigation_menu.html" %}
+</aside>
+
+
+<main id="content">
+	{% block content %}{% endblock %}
+</main>
+
+<footer></footer>
+{% endblock %}

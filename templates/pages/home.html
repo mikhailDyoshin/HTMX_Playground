@@ -1,7 +1,5 @@
-{% from "/macros/nav_link.html" import nav_link %}
+{% extends "page.html" %}
 
-{% extends "base.html" %}
-
-{% block body %}
-Hello
+{% block content %}
+{% include "/partials/home.html" %}
 {% endblock %}

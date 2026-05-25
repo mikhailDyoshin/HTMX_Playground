@@ -10,11 +10,11 @@
 	<script src="{{ url_for('static', filename='js/htmx.js') }}"></script>
 </head>
 
-<body id="body" class="container_wrapper">
-	<div id="menu"></div>
+<body>
+	<div id="app">
 	{% block body %}
-
 	{% endblock %}
+	</div>
 </body>
 
 </html>
